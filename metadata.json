@@ -1,0 +1,6 @@
+{
+  "name": "AgriMart",
+  "description": "AgriMart – Grow Better, Live Better. Agriculture E-Commerce, Crop Purchasing, and POS Management Platform.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

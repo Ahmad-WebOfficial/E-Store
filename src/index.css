@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-agri-primary: #087A35;
+  --color-agri-dark: #064E2B;
+  --color-agri-secondary: #159447;
+  --color-agri-light: #EAF7EC;
+  --color-agri-yellow: #FACC15;
+  --color-agri-bg: #FFFFFF;
+  --color-agri-surface: #F7FAF7;
+  --color-agri-text: #17251C;
+  --color-agri-muted: #64748B;
+  --color-agri-border: #E5E7EB;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    color: #17251C;
+    background-color: #FFFFFF;
+    scroll-behavior: smooth;
+  }
+
+  body {
+    overflow-x: hidden;
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  .print-only {
+    display: block !important;
+  }
+}
